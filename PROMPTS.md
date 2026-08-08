@@ -7,10 +7,12 @@
 **Developer:** Ansh Vishwakarma
 
 **Repository:**  
-?
+
+https://github.com/Ansh-vibe/Ansh-s-Zynora-Autonomous-AI-Creator
 
 **Live Demo:**  
-?
+
+https://zynora-five.vercel.app/
 
 ---
 
@@ -370,19 +372,19 @@ The submission resources were organized as:
 
 **Source Repository**
 
-?
+https://github.com/Ansh-vibe/Ansh-s-Zynora-Autonomous-AI-Creator
 
 **AI Usage Log**
 
-?
+https://github.com/Ansh-vibe/Ansh-s-Zynora-Autonomous-AI-Creator/blob/main/AI_USAGE_LOG.md
 
 **Prompt History**
 
-?
+https://github.com/Ansh-vibe/Ansh-s-Zynora-Autonomous-AI-Creator/blob/main/PROMPTS.md
 
 **Live Demo**
 
-?
+https://zynora-five.vercel.app/
 
 ---
 
