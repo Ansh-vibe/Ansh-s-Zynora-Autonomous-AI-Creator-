@@ -4,7 +4,7 @@
 
 **Project Name:** Zynora — Ansh's Autonomous AI Creator
 
-**Repository:** Zynora-Ansh-s-Autonomous-AI-Creator
+**Repository:** Ansh-s-Zynora-Autonomous-AI-Creator
 
 **Developer:** Ansh Vishwakarma
 
@@ -381,19 +381,19 @@ The development server was stopped after testing using `Ctrl + C`.
 
 **Source Repository:**
 
-?
+https://github.com/Ansh-vibe/Ansh-s-Zynora-Autonomous-AI-Creator
 
 **AI Usage Log:**
 
-?
+https://github.com/Ansh-vibe/Ansh-s-Zynora-Autonomous-AI-Creator/blob/main/AI_USAGE_LOG.md
 
 **Prompt History:**
 
-?
+https://github.com/Ansh-vibe/Ansh-s-Zynora-Autonomous-AI-Creator/blob/main/PROMPTS.md
 
 **Live Demo:**
 
-?
+https://zynora-five.vercel.app/
 
 ---
 
